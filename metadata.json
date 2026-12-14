@@ -1,0 +1,6 @@
+{
+  "name": "نبيل الخفاجي | مهندس البرمجيات والتطبيقات",
+  "description": "الموقع الشخصي ومعرض الأعمال الخاص بالمبرمج نبيل الخفاجي — تصميم واجهات، تطوير البرامج، وبناء التطبيقات الذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
